@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Ilustração de porta-canetas de mesa">
+<defs>
+  <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#3E0A80"/>
+    <stop offset="1" stop-color="#6410C9"/>
+  </linearGradient>
+  <pattern id="cam" width="10" height="7" patternUnits="userSpaceOnUse">
+    <rect width="10" height="1.8" y="5.2" fill="#000" opacity=".17"/>
+  </pattern>
+  <pattern id="pontos" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.1" fill="#fff" opacity=".12"/>
+  </pattern>
+</defs>
+<rect width="480" height="360" fill="url(#fundo)"/>
+<rect width="480" height="360" fill="url(#pontos)"/><ellipse cx="240" cy="306" rx="96" ry="14" fill="#000" opacity=".28"/><rect x="199" y="70" width="12" height="150" rx="6" fill="#FFFF00" transform="rotate(-14 205 220)"/><rect x="222" y="70" width="12" height="150" rx="6" fill="#FFFFFF" transform="rotate(8 228 220)"/><rect x="256" y="70" width="12" height="150" rx="6" fill="#E9E9E9" transform="rotate(-4 262 220)"/><rect x="279" y="70" width="12" height="150" rx="6" fill="#FFFF00" transform="rotate(18 285 220)"/><path d="M165 150 L315 150 L315 292 Q315 304 303 304 L177 304 Q165 304 165 292 Z" fill="#E9E9E9" /><path d="M165 150 L315 150 L315 292 Q315 304 303 304 L177 304 Q165 304 165 292 Z" fill="url(#cam)"/><ellipse cx="240" cy="150" rx="75" ry="15" fill="#C9C4D6"/><ellipse cx="240" cy="152" rx="64" ry="10" fill="#12091F"/><rect x="238" y="152" width="4" height="150" fill="#C9C4D6"/></svg>

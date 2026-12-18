@@ -1,0 +1,3 @@
+# Site em preparacao: sem indexacao ate os placeholders serem resolvidos.
+User-agent: *
+Disallow: /

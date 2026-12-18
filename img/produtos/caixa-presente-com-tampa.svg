@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Ilustração de caixa-presente com tampa">
+<defs>
+  <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#3E0A80"/>
+    <stop offset="1" stop-color="#6410C9"/>
+  </linearGradient>
+  <pattern id="cam" width="10" height="7" patternUnits="userSpaceOnUse">
+    <rect width="10" height="1.8" y="5.2" fill="#000" opacity=".17"/>
+  </pattern>
+  <pattern id="pontos" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.1" fill="#fff" opacity=".12"/>
+  </pattern>
+</defs>
+<rect width="480" height="360" fill="url(#fundo)"/>
+<rect width="480" height="360" fill="url(#pontos)"/><ellipse cx="240" cy="316" rx="130" ry="19" fill="#000" opacity=".28"/><path d="M130 190 H310 V292 H130 Z" fill="#E9E9E9" /><path d="M130 190 H310 V292 H130 Z" fill="url(#cam)"/><path d="M310 190 L362 160 V262 L310 292 Z" fill="#C9C4D6" /><path d="M310 190 L362 160 V262 L310 292 Z" fill="url(#cam)"/><path d="M122 138 H318 V186 H122 Z" fill="#FFFFFF" /><path d="M122 138 H318 V186 H122 Z" fill="url(#cam)"/><path d="M318 138 L370 108 V156 L318 186 Z" fill="#E9E9E9" /><path d="M318 138 L370 108 V156 L318 186 Z" fill="url(#cam)"/><path d="M122 138 L174 108 H370 L318 138 Z" fill="#E9E9E9" /><path d="M122 138 L174 108 H370 L318 138 Z" fill="url(#cam)"/><rect x="202" y="138" width="36" height="154" fill="#FFFF00"/><rect x="202" y="138" width="36" height="154" fill="url(#cam)"/><path d="M202 138 L254 108 H290 L238 138 Z" fill="#FFFF00"/></svg>
