@@ -922,6 +922,7 @@ th { background: var(--noite); color: var(--branco); font-weight: 700; }
 .wa-flutuante svg { width: 1.9rem; height: 1.9rem; flex: none; }
 .rv .wa-flutuante { animation: entra 0.6s var(--mola) 1.2s both; }
 .menu-aberto .wa-flutuante { opacity: 0; pointer-events: none; }
+@media (max-width: 40em) { .rodape { padding-bottom: 5.5rem; } }
 @media (max-width: 30em) { .wa-flutuante .wa-rotulo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .wa-flutuante { padding: 0.5rem 0.75rem; border-radius: 999px; } }
 
 /* ---- Revelacao ao rolar (so com .rv = JS + movimento permitido) -------- */
