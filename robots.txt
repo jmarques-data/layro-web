@@ -1,3 +1,4 @@
-# Site em preparacao: sem indexacao ate os placeholders serem resolvidos.
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://layro.com.br/sitemap.xml
