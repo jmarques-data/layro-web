@@ -88,15 +88,29 @@
       saida.textContent = mm + ' mm';
     };
 
+    var botaoWa = painel.querySelector('[data-config-wa]');
+    var montarWa = function () {
+      if (!botaoWa) return;
+      var cor = function (g) {
+        var m = painel.querySelector('input[name="cor-' + g + '"]:checked');
+        return m ? m.parentNode.querySelector('.amostra-nome').textContent : '';
+      };
+      var t = (campoTexto.value || '').replace(/\s+/g, ' ').trim() || 'Seu nome';
+      var msg = 'Olá, Layro! Quero um chaveiro: texto "' + t + '", base ' + cor('base').toLowerCase() +
+        ', texto ' + cor('texto').toLowerCase() + ', ' + (Number(largura.value) || 60) + ' mm de largura.';
+      botaoWa.setAttribute('href', botaoWa.getAttribute('href').split('?')[0] + '?text=' + encodeURIComponent(msg));
+    };
     painel.addEventListener('change', function (e) {
+      montarWa();
       if (e.target.name === 'cor-base') pintar('base');
       if (e.target.name === 'cor-texto') pintar('texto');
     });
-    campoTexto.addEventListener('input', escrever);
-    largura.addEventListener('input', medir);
+    campoTexto.addEventListener('input', function () { escrever(); montarWa(); });
+    largura.addEventListener('input', function () { medir(); montarWa(); });
     pintar('base');
     pintar('texto');
     escrever();
     medir();
+    montarWa();
   }
 })();
